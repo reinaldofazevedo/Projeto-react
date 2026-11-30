@@ -13,13 +13,22 @@ const estilosPorVariante: Record<VarianteBotao, string> = {
 
 type BotaoProps = ButtonHTMLAttributes<HTMLButtonElement> & {
   variante?: VarianteBotao;
+  children?: React.ReactNode;
 };
 
 export function Botao({
   variante = "primario",
   type = "button",
   className = "",
+  children,
   ...restante
 }: BotaoProps) {
-  return <button type={type} className={className} {...restante} />;
+  return (<button
+      type={type}
+      className={`cursor-pointer ${estilosPorVariante[variante]} ${className}`}
+      {...restante}
+    >
+      {children}
+    </button>
+  );
 }
