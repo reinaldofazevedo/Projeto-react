@@ -3,6 +3,6 @@ type BotaoProps = {
   onClick: () => void;
 };
 
-export function Botao({ Agendar, onClick }: BotaoProps) {
+export function Botao({ texto, onClick }: BotaoProps) {
   return <button onClick={onClick}>{texto}</button>;
 }
