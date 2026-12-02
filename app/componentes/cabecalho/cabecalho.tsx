@@ -12,11 +12,14 @@ export function Cabecalho({
     <header>
       <h1 id="titulo-logo">{titulo}</h1>
       {mostrarBotaoAlterar && (
-        <Botao id="btn-mudar-comercio" className="btn-editar-comercio">
+        <Botao
+          id="btn-mudar-comercio"
+          className="btn-editar-comercio"
+          style={{ display: "none" }}
+        >
           ✏️ Alterar Nome do Estabelecimento
         </Botao>
       )}
-      <Botao variante="contorno">Excluir</Botao>
     </header>
   );
 }

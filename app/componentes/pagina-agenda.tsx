@@ -4,8 +4,7 @@ import { FormularioEstabelecimento } from "@/app/componentes/formulario/formular
 
 export function PaginaAgenda() {
   return (
-    <main className="mx-auto max-w-[950px]">
-      <Cabecalho />
+    <main>
       <Cabecalho mostrarBotaoAlterar={true} />
       <FormularioEstabelecimento />
     </main>
